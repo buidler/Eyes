@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme resources for the Eyes app, defining UI styles and colors -->
+<resources>
+    <!-- Main app theme, supporting light and dark modes with no ActionBar -->
+    <style name="Theme.Eyes" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color for buttons, toolbars, and main UI elements -->
+        <item name="colorPrimary">@color/eyes_primary</item>
+
+        <!-- Darker variant of primary color for emphasis or dark mode -->
+        <item name="colorPrimaryVariant">@color/eyes_primary_variant</item>
+
+        <!-- Color used on primary-colored backgrounds (e.g., text, icons) -->
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Secondary color for interactive elements like buttons -->
+        <item name="colorSecondary">@color/eyes_secondary</item>
+
+        <!-- Darker secondary variant for hover or active states -->
+        <item name="colorSecondaryVariant">@color/eyes_secondary_variant</item>
+
+        <!-- Background color for the app -->
+        <item name="android:windowBackground">?android:attr/windowBackground</item>
+
+        <!-- Text appearance for primary text (e.g., titles) -->
+        <item name="android:textAppearanceLarge">?attr/textAppearanceHeadline6</item>
+
+        <!-- Text appearance for secondary text (e.g., timestamps) -->
+        <item name="android:textAppearanceSmall">?attr/textAppearanceBody2</item>
+
+        <!-- Ensure high contrast for accessibility -->
+        <item name="android:textColorPrimary">@color/eyes_primary</item>
+        <item name="android:textColorSecondary">@color/eyes_secondary_variant</item>
+    </style>
+
+    <!--
+        Note: Uses MaterialComponents for modern component styling (e.g., buttons, RecyclerView).
+        Supports DayNight for automatic dark mode based on system settings.
+        Ensure colors in colors.xml meet WCAG 4.5:1 contrast ratio for accessibility.
+        If a custom toolbar is needed, add Toolbar to layouts and set up in Activities.
+        Verify colorPrimary, colorSecondary, etc., are defined in res/values/colors.xml.
+    -->
+</resources>

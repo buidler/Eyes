@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Color resources for the Eyes app, used in themes and layouts -->
+<resources>
+
+    <!-- Lighter variant for secondary backgrounds or highlights -->
+    <color name="eyes_primary">#FFBB86FC</color>
+
+    <!-- Secondary color for interactive elements like buttons -->
+    <color name="eyes_secondary">#FF00BFA5</color>
+
+    <!-- Darker secondary variant for hover or active states -->
+    <color name="eyes_secondary_variant">#FF018786</color>
+
+    <!-- Color used on primary-colored backgrounds (e.g., text, icons) -->
+    <color name="eyes_on_primary">#FFFFFFFF</color>
+
+    <!--
+        Note: Restored eyes_on_primary for layout compatibility (e.g., button text).
+        Adjusted eyes_secondary (#FF00BFA5) for WCAG 4.5:1 contrast ratio.
+        For dark mode, define overrides in res/values-night/colors.xml, e.g.:
+        <color name="eyes_primary">#FFBB86FC</color>
+        <color name="eyes_secondary">#FF26A69A</color>
+        Use system colors (@android:color/black, @android:color/white) for black/white.
+        Verify contrast ratios with tools like WebAIM Contrast Checker.
+        If eyes_primary_light is unused, consider removing to simplify resources.
+    -->
+</resources>

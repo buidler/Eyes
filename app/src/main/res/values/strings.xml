@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?><!-- String resources for the Eyes app, used in UI elements and accessibility -->
+<resources>
+    <!-- Application name displayed in launcher and UI -->
+    <string name="app_name">Eyes</string>
+
+    <!-- Title for the recognition history page -->
+    <string name="history_title">识别历史记录</string>
+
+    <!-- Message shown when no history records are available -->
+    <string name="empty_history">暂无历史记录</string>
+
+    <!-- Button text to trigger photo capture -->
+    <string name="take_photo">拍照</string>
+
+    <!-- Button text to view recognition history -->
+    <string name="view_history">查看历史记录</string>
+
+    <!-- Content description for the received image in main screen -->
+    <string name="received_image">接收的图像</string>
+
+    <!-- Content description for the recognition result text -->
+    <string name="result_desc">识别结果：%1$s</string>
+
+    <!-- Content description for the timestamp of a recognition record -->
+    <string name="timestamp_desc">记录时间：%1$s</string>
+
+
+    <!-- Content description for the history page title -->
+    <string name="history_title_desc">识别历史记录标题</string>
+
+    <!-- Content description for the empty history message -->
+    <string name="empty_history_desc">无识别记录提示</string>
+
+    <!-- Content description for the error message in history page -->
+    <string name="error_history_desc">历史记录加载错误提示</string>
+
+    <!-- Content description for the take photo button -->
+    <string name="take_photo_desc">触发拍照按钮</string>
+
+    <!-- Content description for the view history button -->
+    <string name="view_history_desc">查看识别历史按钮</string>
+
+    <!-- Placeholder text for displaying image recognition errors -->
+    <string name="error_result_placeholder">无法识别图像，请重试</string>
+
+    <!-- Content description for the loading progress bar -->
+    <string name="loading_desc">正在加载图像或识别结果</string>
+
+    <!-- Error message for missing permissions -->
+    <string name="error_permissions_denied">缺少权限：%s</string>
+
+    <!-- Error message for model loading failure -->
+    <string name="error_model_failed">模型加载失败：%s</string>
+
+    <!-- Content description for error message -->
+    <string name="error_desc">错误提示：%s</string>
+
+    <!-- Error message for Bluetooth disconnection -->
+    <string name="error_bluetooth_disconnected">蓝牙连接失败，请检查设备</string>
+
+    <!-- Error message for image recognition failure -->
+    <string name="error_recognition_failed">图像识别失败：%s</string>
+
+    <!-- Error message for saving recognition result failure -->
+    <string name="error_save_failed">保存识别结果失败：%s</string>
+
+    <!-- Error message for sending photo command failure -->
+    <string name="error_command_failed">发送拍照命令失败：%s</string>
+
+    <!-- Error message for unknown ViewModel class -->
+    <string name="error_unknown_viewmodel">未知 ViewModel 类：%s</string>
+
+    <!-- Error message for history loading failure -->
+    <string name="error_history_load_failed">加载历史记录失败：%s</string>
+
+    <!-- Placeholder for no recognition result -->
+    <string name="no_result">无结果</string>
+
+    <!-- Placeholder for invalid timestamp -->
+    <string name="invalid_timestamp">无效时间</string>
+
+    <string name="error_unexpected">发生意外错误: %1$s</string>
+
+    <string name="error_bluetooth_general">蓝牙错误：%1$s</string>
+
+    <string name="error_bluetooth_disabled">蓝牙已关闭，请打开蓝牙</string>
+
+    <string name="history_item_desc">识别结果：%1$s，时间：%2$s</string>
+
+
+
+</resources>

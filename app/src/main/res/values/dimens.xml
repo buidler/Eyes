@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dimension resources for the Eyes app, defining standard spacing and text sizes -->
+<resources>
+    <!-- Standard spacing for layout padding and margins -->
+    <dimen name="spacing_standard">12dp</dimen>
+
+    <!-- Small spacing for tighter layouts or secondary elements -->
+    <dimen name="spacing_small">8dp</dimen>
+
+    <!-- Large spacing for prominent elements or larger screens -->
+    <dimen name="spacing_large">16dp</dimen>
+
+    <!-- Text size for titles (e.g., history_title) -->
+    <dimen name="text_size_title">20sp</dimen>
+
+    <!-- Text size for body text (e.g., result_text_view) -->
+    <dimen name="text_size_body">16sp</dimen>
+
+    <!-- Text size for secondary text (e.g., timestamp_text_view) -->
+    <dimen name="text_size_small">14sp</dimen>
+
+    <!--
+        Note: Added text_size_small for timestamp_text_view in item_recognition_result.xml.
+        Renamed padding_standard to spacing_standard for broader use (padding and margin).
+        Use sp for text sizes to support dynamic font scaling (accessibility).
+        For tablet or large screens, create res/values-sw600dp/dimens.xml, e.g.:
+        <dimen name="spacing_standard">16dp</dimen>
+        Ensure touch targets (e.g., buttons) are at least 44dp for WCAG compliance.
+    -->
+</resources>

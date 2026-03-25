@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android manifest for the Eyes app, defining permissions, activities, and app configuration -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions for Bluetooth functionality -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+    <uses-permission android:name="android.permission.BLUETOOTH"
+        tools:ignore="InsecureBluetoothPermission" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"
+        tools:ignore="InsecureBluetoothPermission" />
+
+    <!-- Application configuration -->
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Eyes"
+        tools:targetApi="31">
+
+        <!-- Main entry point of the app, handles image recognition -->
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Eyes">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activity for displaying recognition history -->
+        <activity
+            android:name=".ui.imageRecognitionHistory.ImageRecognitionHistoryActivity"
+            android:label="@string/history_title"
+            android:theme="@style/Theme.Eyes"
+            android:exported="false" />
+
+    </application>
+</manifest>
